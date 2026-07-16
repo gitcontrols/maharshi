@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutual Funds & PMS | Maharishi & Brahmrishi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background: var(--color-primary-dark);
+            color: var(--color-white);
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: var(--color-white);
+            margin-bottom: 1rem;
+        }
+
+        .funds-container {
+            margin-top: -3rem;
+            position: relative;
+            z-index: 10;
+            background: var(--color-white);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            background-color: var(--color-primary-dark);
+            color: var(--color-white);
+            text-align: center;
+            padding: 1rem;
+            font-size: 1.25rem;
+            font-weight: 700;
+            border-radius: var(--radius-md) var(--radius-md) 0 0;
+            margin-bottom: 1rem;
+        }
+        
+        .sub-title {
+            background-color: #df9e38;
+            color: var(--color-primary-dark);
+            text-align: center;
+            padding: 0.5rem;
+            font-weight: 600;
+            margin-top: -1rem;
+            margin-bottom: 1rem;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 0.5rem;
+        }
+
+        .data-table th {
+            background-color: #df9e38;
+            color: var(--color-primary-dark);
+            padding: 1rem;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .data-table th:first-child { border-radius: var(--radius-md) 0 0 var(--radius-md); }
+        .data-table th:last-child { border-radius: 0 var(--radius-md) var(--radius-md) 0; }
+
+        .data-table td {
+            background-color: #f1f5f9;
+            padding: 1rem;
+            text-align: center;
+            vertical-align: middle;
+            border: 2px solid var(--color-white);
+        }
+
+        .data-table td:first-child { 
+            background-color: #e2e8f0; 
+            font-weight: 600; 
+            border-radius: var(--radius-md) 0 0 var(--radius-md); 
+        }
+
+        .data-table td:last-child { border-radius: 0 var(--radius-md) var(--radius-md) 0; }
+
+        .link-text {
+            color: var(--color-primary);
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        
+        .mt-4 { margin-top: 3rem; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="M&B Logo" class="logo-img">
+                Maharishi & Brahmrishi
+            </a>
+            <button class="mobile-menu-btn"><i data-lucide="menu"></i></button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="insurance.html">Insurance</a>
+                <a href="mutual-funds.html" class="active">Mutual Funds</a>
+                <a href="careers.html">Careers</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="support.html" class="btn btn-outline" style="color: var(--color-white); border-color: var(--color-white);">
+                    <i data-lucide="phone"></i> Call
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Investments Portfolio</h1>
+            <p>Explore PMS and Mutual Funds for your wealth creation.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="funds-container">
+            
+            <!-- PMS Section -->
+            <div class="section-title">PMS</div>
+            <div style="overflow-x: auto;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Factsheet</th>
+                            <th>Manufacturer</th>
+                            <th>Ticket Size</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><a href="#" class="link-text" style="color:var(--color-text-main); font-weight: normal; text-decoration: underline;">IIFL Bluechip Alpha Portfolio</a></td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>IIFL Capital Services Ltd.</td>
+                            <td>Rs.50 lacs</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="link-text" style="color:var(--color-text-main); font-weight: normal; text-decoration: underline;">IIFL Flagship Leaders Portfolio</a></td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>IIFL Capital Services Ltd.</td>
+                            <td>Rs.50 lacs</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="link-text" style="color:var(--color-text-main); font-weight: normal; text-decoration: underline;">360 ONE Phoenix Fund</a></td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>360 One</td>
+                            <td>Rs.50 lacs</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="link-text" style="color:var(--color-text-main); font-weight: normal; text-decoration: underline;">360 ONE Multicap PMS Fund</a></td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>360 One</td>
+                            <td>Rs.50 lacs</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="link-text" style="color:var(--color-text-main); font-weight: normal; text-decoration: underline;">Carnelian Capital Compounder Strategy</a></td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>Carnelian</td>
+                            <td>Rs.50 lacs</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="link-text" style="color:var(--color-text-main); font-weight: normal; text-decoration: underline;">Carnelian Shift Strategy</a></td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>Carnelian</td>
+                            <td>Rs.50 lacs</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="link-text" style="color:var(--color-text-main); font-weight: normal; text-decoration: underline;">Enam India Vision Portfolio</a></td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>Enam India</td>
+                            <td>Rs.50 lacs</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Mutual Funds Section -->
+            <div class="section-title mt-4">Mutual Fund</div>
+            <div class="sub-title">CAGR Returns %</div>
+            <div style="overflow-x: auto;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Scheme Name</th>
+                            <th>Category</th>
+                            <th>Factsheet</th>
+                            <th>1 Years</th>
+                            <th>3 Years</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="font-weight: normal;">ICICI Pru Equity & Debt Fund</td>
+                            <td>Aggressive Hybrid Fund</td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>1.73</td>
+                            <td>16.23</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: normal;">Aditya Birla SL Arbitrage Fund</td>
+                            <td>Aggressive Hybrid Fund</td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>6.10</td>
+                            <td>6.95</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: normal;">Edelweiss Arbitrage Fund</td>
+                            <td>Arbitrage Fund</td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>6.00</td>
+                            <td>6.99</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: normal;">Invesco India Arbitrage Fund</td>
+                            <td>Arbitrage Fund</td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>6.13</td>
+                            <td>7.03</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: normal;">Kotak Arbitrage Fund</td>
+                            <td>Arbitrage Fund</td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>6.15</td>
+                            <td>7.16</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: normal;">SBI Arbitrage Opportunities Fund</td>
+                            <td>Arbitrage Fund</td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>6.26</td>
+                            <td>7.10</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: normal;">Tata Arbitrage Fund</td>
+                            <td>Arbitrage Fund</td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>6.14</td>
+                            <td>6.93</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: normal;">SBI Contra Fund</td>
+                            <td>Contra</td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>-3.21</td>
+                            <td>15.27</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: normal;">HDFC Equity Savings Fund</td>
+                            <td>Equity</td>
+                            <td><a href="#" class="link-text">Latest Factsheet</a></td>
+                            <td>-</td>
+                            <td>8.82</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: var(--color-white); margin-bottom: 1rem; display: inline-flex;">
+                        <img src="assets/images/logo.jpg" alt="M&B Logo" class="logo-img">
+                        Maharishi & Brahmrishi
+                    </a>
+                    <p>Kingshuk Tower, 4/1 M B Road, Belghoria, Kolkata, West Bengal 700056</p>
+                    <p style="margin-top: 1rem;"><i data-lucide="phone" size="16" style="display:inline; vertical-align:middle;"></i> +91 7278030201</p>
+                    <p style="margin-top: 0.5rem;"><i data-lucide="mail" size="16" style="display:inline; vertical-align:middle;"></i> contact@maharshi-brahmarshi.com</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                        <a href="#" aria-label="X (Twitter)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="insurance.html">Insurance</a></li>
+                        <li><a href="mutual-funds.html">Mutual Funds</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="support.html">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Maharishi & Brahmrishi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+    <script src="js/main.js"></script>
+</body>
+</html>

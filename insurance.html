@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insurance Products | Maharishi & Brahmrishi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background: var(--color-primary-dark);
+            color: var(--color-white);
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: var(--color-white);
+            margin-bottom: 1rem;
+        }
+
+        .insurance-container {
+            margin-top: -3rem;
+            position: relative;
+            z-index: 10;
+            background: var(--color-white);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            background-color: var(--color-gold-light);
+            color: var(--color-text-main);
+            text-align: center;
+            padding: 1rem;
+            font-size: 1.25rem;
+            font-weight: 700;
+            border-radius: var(--radius-md) var(--radius-md) 0 0;
+            margin-bottom: 1rem;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 0.5rem;
+        }
+
+        .data-table th {
+            background-color: #df9e38;
+            color: var(--color-primary-dark);
+            padding: 1rem;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .data-table th:first-child { border-radius: var(--radius-md) 0 0 var(--radius-md); }
+        .data-table th:last-child { border-radius: 0 var(--radius-md) var(--radius-md) 0; }
+
+        .data-table td {
+            background-color: #f1f5f9;
+            padding: 1rem;
+            text-align: center;
+            vertical-align: middle;
+            border: 2px solid var(--color-white);
+        }
+
+        .data-table td:first-child { 
+            background-color: #e2e8f0; 
+            font-weight: 600; 
+            border-radius: var(--radius-md) 0 0 var(--radius-md); 
+        }
+
+        .data-table td:last-child { border-radius: 0 var(--radius-md) var(--radius-md) 0; }
+
+        .link-text {
+            color: var(--color-primary);
+            text-decoration: underline;
+            cursor: pointer;
+            display: block;
+            margin: 0.25rem 0;
+        }
+        
+        .mt-4 { margin-top: 3rem; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="M&B Logo" class="logo-img">
+                Maharishi & Brahmrishi
+            </a>
+            <button class="mobile-menu-btn"><i data-lucide="menu"></i></button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="insurance.html" class="active">Insurance</a>
+                <a href="mutual-funds.html">Mutual Funds</a>
+                <a href="careers.html">Careers</a>
+                <a href="support.html">Support</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="support.html" class="btn btn-outline" style="color: var(--color-white); border-color: var(--color-white);">
+                    <i data-lucide="phone"></i> Call
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Insurance Solutions</h1>
+            <p>Comprehensive protection plans from India's leading providers.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="insurance-container">
+            
+            <!-- Life Insurance Section -->
+            <div class="section-title">Life Insurance</div>
+            <div style="overflow-x: auto;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Manufacturer</th>
+                            <th>Product Deck</th>
+                            <th>Spoc List</th>
+                            <th>Overview</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="4" style="background-color: #f1f5f9; border-radius: var(--radius-md) 0 0 var(--radius-md);">Life<br>Insurance</td>
+                            <td>ICICI Prudential</td>
+                            <td><a href="#" class="link-text">ICICI Prudential</a></td>
+                            <td><a href="#" class="link-text">ICICI Prudential</a></td>
+                            <td rowspan="4" style="background-color: #e2e8f0; border-radius: 0 var(--radius-md) var(--radius-md) 0;"><a href="#" class="link-text">Overview</a></td>
+                        </tr>
+                        <tr>
+                            <td>HDFC Life</td>
+                            <td><a href="#" class="link-text">HDFC Life</a></td>
+                            <td><a href="#" class="link-text">HDFC Life</a></td>
+                        </tr>
+                        <tr>
+                            <td>Bajaj Allianz Life</td>
+                            <td><a href="#" class="link-text">BAJAJ Life</a></td>
+                            <td><a href="#" class="link-text">BAJAJ Life</a></td>
+                        </tr>
+                        <tr>
+                            <td>Aditya Birla Sun Life Insurance</td>
+                            <td><a href="#" class="link-text">Aditya Birla Sun Life Insurance</a></td>
+                            <td><a href="#" class="link-text">Aditya Birla Sun Life Insurance</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Non-Life Insurance Section -->
+            <div class="section-title mt-4">Non-Life Insurance</div>
+            <div style="overflow-x: auto;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Manufacturer</th>
+                            <th>Important URLs</th>
+                            <th>Overview</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Health<br>Insurance</td>
+                            <td>Manipal Cigna, HDFC ERGO, Care HI (earlier known as Religare), Star Health, ICICI Lombard</td>
+                            <td>For quote extraction and policy placement <br><a href="#" class="link-text" style="display:inline-block">Click here</a></td>
+                            <td rowspan="2" style="background-color: #e2e8f0; border-radius: 0 var(--radius-md) var(--radius-md) 0;"><a href="#" class="link-text">Overview</a></td>
+                        </tr>
+                        <tr>
+                            <td>General<br>Insurance</td>
+                            <td>Bajaj General, Go Digit, Iffco Tokio General, HDFC Ergo</td>
+                            <td>For MSME Product details <br><a href="#" class="link-text" style="display:inline-block">Click here</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: var(--color-white); margin-bottom: 1rem; display: inline-flex;">
+                        <img src="assets/images/logo.jpg" alt="M&B Logo" class="logo-img">
+                        Maharishi & Brahmrishi
+                    </a>
+                    <p>Kingshuk Tower, 4/1 M B Road, Belghoria, Kolkata, West Bengal 700056</p>
+                    <p style="margin-top: 1rem;"><i data-lucide="phone" size="16" style="display:inline; vertical-align:middle;"></i> +91 7278030201</p>
+                    <p style="margin-top: 0.5rem;"><i data-lucide="mail" size="16" style="display:inline; vertical-align:middle;"></i> contact@maharshi-brahmarshi.com</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                        <a href="#" aria-label="X (Twitter)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="insurance.html">Insurance</a></li>
+                        <li><a href="mutual-funds.html">Mutual Funds</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="support.html">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Maharishi & Brahmrishi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+    <script src="js/main.js"></script>
+</body>
+</html>
